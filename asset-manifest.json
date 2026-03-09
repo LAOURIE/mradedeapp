@@ -1,0 +1,10 @@
+{
+  "files": {
+    "main.js": "/mradedeapp/static/js/main.f61a42f8.js",
+    "index.html": "/mradedeapp/index.html",
+    "main.f61a42f8.js.map": "/mradedeapp/static/js/main.f61a42f8.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.f61a42f8.js"
+  ]
+}
